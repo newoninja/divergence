@@ -9,7 +9,7 @@ type Cell struct {
 	// Colour changes constantly between runs — a TTY versus a CI pipe, a
 	// different TERM, a tool that decided to disable colour — and reporting
 	// those as differences would bury the one line that actually changed.
-	Fg, Bg int
+	Fg, Bg                   int
 	Bold, Underline, Reverse bool
 }
 

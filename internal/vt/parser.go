@@ -74,9 +74,9 @@ type Parser struct {
 	oscBuffer     []byte
 
 	// UTF-8 decoding state, carried across chunk boundaries.
-	utf8Buf   [4]byte
-	utf8Len   int
-	utf8Need  int
+	utf8Buf  [4]byte
+	utf8Len  int
+	utf8Need int
 }
 
 const maxParams = 32
